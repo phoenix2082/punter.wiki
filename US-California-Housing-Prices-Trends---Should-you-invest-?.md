@@ -1,5 +1,13 @@
 # Work in Progress. Write a good story here.
 
+## DataSource - US California Housing Prices Dataset
+
+| Some Trends   | Some More     | Some More     |
+| ------------- | ------------- | ------------- |
+| <a href="url"><img src="https://github.com/phoenix2082/punter/blob/master/images/housing/histograms/Households.png" align="left" height="230" width="230"/> |  <a href="url"><img src="https://github.com/phoenix2082/punter/blob/master/images/housing/histograms/Housing_median_age.png" align="left" height="230" width="230"/> | <a href="url"><img src="https://github.com/phoenix2082/punter/blob/master/images/housing/histograms/Latitude.png" align="left" height="230" width="230"/> |
+| <a href="url"><img src="https://github.com/phoenix2082/punter/blob/master/images/housing/histograms/Longitude.png" align="left" height="230" width="230"/> | <a href="url"><img src="https://github.com/phoenix2082/punter/blob/master/images/housing/histograms/Median_house_value.png" align="left" height="230" width="230"/> | <a href="url"><img src="https://github.com/phoenix2082/punter/blob/master/images/housing/histograms/Median_income.png" align="left" height="230" width="230"/>  |
+| <a href="url"><img src="https://github.com/phoenix2082/punter/blob/master/images/housing/histograms/Population.png" align="left" height="230" width="230"/>   |  <a href="url"><img src="https://github.com/phoenix2082/punter/blob/master/images/housing/histograms/Total_bedrooms.png" align="left" height="230" width="230"/>  | <a href="url"><img src="https://github.com/phoenix2082/punter/blob/master/images/housing/histograms/Total_rooms.png" align="left" height="230" width="230"/> |
+
 Run "lien repl" command from project root directory and switch to namespace using below command:
 
 
