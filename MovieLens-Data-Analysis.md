@@ -1,5 +1,3 @@
-# Work in Progress
-
 
 | **Most rated movies.** |
 | ------------------------------ | 
